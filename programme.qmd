@@ -18,13 +18,13 @@ Below is the planned programme of the HOSSLab hackathon, the networking event, a
 |:---:|-----------------------|
 | 09:30 | Coffee - Registration Opens |
 | 10:15 | Welcome by the HOSS Lab |
-| 10:30 | Plenary Talks x4 |
-| <br> 11:50 | - Invited Talk - <br> **Managing Open, Collaborative, and Reproducible Projects** <br> Timothy J. Luke <br> <small> *Department of Psychology, University of Gothenburg* </small> |
-| 12:30 | Lunch (Provided) <br> Universitetsklubben |
-| <br> 13:45 | - Invited Talk - <br> **The Future of Open Science** <br> Gustav Nilsonne <br> <small> *Department of Clinical Neuroscience, Karolinska Institutet* </small> |
-| <br> 14:30 | - Practical Session - <br> **Navigating Open Data: Tips, Tools, and Traps** <br> Lisa Hjelmfors & Kaori Hoshi Larsson <br> <small> University Library, Department for Research Support |
+| 10:30 | Plenary Talks: <br><small> **Per Davidson**, Karolinska Institutet <br> *Reviewer-Induced p-Hacking and Trying to Get a Paper Based on a Flawed Design Published to Be Able to Tell the World About Those Flaws – Adventures in PTSD and Fear Conditioning Research* <br><span style="display:block; height:9px;"></span> **Aline Rådestad**, Karolinska Institutet <br> *The Power of Power: The Association Between Reporting a Statistical Power Analysis and the Probability of Being Approved Funding for Psychological Research Projects* <br><span style="display:block; height:9px;"></span> **Ineke Luijten**, SciLifeLab <br> *The Last Mile: Four Years of Tracking Open Science Implementation in Swedish Universities* </small> |
+| 11:30 | Invited Talk: <br> **Managing Open, Collaborative, and Reproducible Projects** <br> Timothy J. Luke <br> <small> *Department of Psychology, University of Gothenburg* </small> |
+| 12:30 | **Lunch** (Provided) <br> Universitetsklubben |
+| 13:45 | Invited Talk: <br> **The Future of Open Science** <br> Gustav Nilsonne <br> <small> *Department of Clinical Neuroscience, Karolinska Institutet* </small> |
+| 14:30 | Practical Session: <br> **Navigating Open Data: Tips, Tools, and Traps** <br> Lisa Hjelmfors & Kaori Hoshi Larsson <br> <small> *Linköping University Library, Department for Research Support* </small> |
 | 15:15 | Coffee Break |
-| 15:45 | Annual OSCS Meeting for members |
+| 15:45 | Annual OSCS Meeting |
 
 :::
 
@@ -47,15 +47,15 @@ On the Monday before the conference, the HOSSLab will host a hackathon titled: �
 :::
 
 ::: {.framed-section}
-## **Networking/Conference Dinner**
-After the HOSSLab Hackathon (ends at around 18:00) on **Monday 30th**, we meet up at restaurant/bar *Pepa Deli* in Linköping town center.
+## **OSCS Conference Dinner**
+After the HOSSLab Hackathon on **Monday 30th**, we meet up at restaurant/bar *Picoteo* in Linköping town center.
 
 #### **Information**
 
-* Monday November 30th, after 18:00
-* Restaurant Pepa Deli, Stora Torget 1, Linköping
+* Monday November 30th, 18:30
+* Restaurant Picoteo, Ågatan 39, Linköping
 * Food and drinks are at own expense
 * Hackathon attendance not neccessary, everyone attending conference and/or hackathon are welcome!
 
-<small> Restaurant website (English menu available): [pepadeli.se](https://www.pepadeli.se/) </small> 
+<small> Restaurant website (in Swedish): [picoteo.nu](https://picoteo.nu/) </small> 
 :::

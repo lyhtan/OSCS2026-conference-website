@@ -120,7 +120,7 @@ On the Monday before the conference, the HOSSLab will host a hackathon titled: ‚
 :::
 
 ::: {.framed-section}
-## **Networking/Conference Dinner**
+## **OSCS Conference Dinner**
 After the HOSSLab Hackathon (ends at around 18:00) on **Monday 30th**, we meet up at restaurant/bar *Pepa Deli* in Link√∂ping town center. Find more information on the Programme page!
 
 [**Full programme**](programme.qmd){.btn .btn-primary .btn-lg}
